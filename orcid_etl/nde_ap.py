@@ -10,7 +10,7 @@ What this deliberately does *not* do: register this dataset in the NDE
 Dataset Register. That needs a license IRI, catalog IRI and access-rights
 statement that aren't derivable from this codebase -- see the ``# TODO(IISG)``
 marker below. This is the same open gap tracked in knaw-iisg/biblio-etl#5,
-knaw-iisg/archive-etl#4, knaw-iisg/findingaid-etl#3 and
+knaw-iisg/archive-marc-etl#4, knaw-iisg/archive-etl#3 and
 knaw-iisg/authorities-etl#1 -- not a regression specific to this pipeline.
 A minimal sdo:Dataset node is still emitted so that sdo:isPartOf resolves to
 something.

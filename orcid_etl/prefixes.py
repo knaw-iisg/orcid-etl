@@ -10,7 +10,7 @@ DATASET = Namespace(ID + "dataset/")
 # schema.org: https://, as SCHEMA-AP-NDE requires ("publishers MUST use the
 # https://schema.org/ namespace for newly published datasets" --
 # https://docs.nde.nl/schema-profile/). Matches dataverse-etl; biblio-etl,
-# archive-etl, findingaid-etl and authorities-etl currently use http://,
+# archive-marc-etl, archive-etl and authorities-etl currently use http://,
 # which is actually the non-compliant one of the two schemes -- see the
 # cross-repo note in nde_ap.py.
 SDO = Namespace("https://schema.org/")

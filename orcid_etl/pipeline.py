@@ -3,7 +3,7 @@ and other affiliation/activity types are intentionally left out) to RDF in
 schema.org (sdo) terms.
 
 Organization identity is handled directly by ORCID/ROR/FUNDREF/DOI: unlike
-biblio-etl/archive-etl/findingaid-etl, which mint bare local authority IRIs
+biblio-etl/archive-marc-etl/archive-etl, which mint bare local authority IRIs
 that authorities-etl later fills in with names and sameAs links, every
 Person/Organization/CreativeWork node here is minted at its own real,
 dereferenceable external identifier from the start (orcid.org, ror.org,

@@ -3,8 +3,8 @@
 One of six KNAW/IISG ETL pipelines producing [NDE Schema.org Application
 Profile](https://docs.nde.nl/schema-profile/)-conformant RDF, alongside
 [biblio-etl](https://github.com/knaw-iisg/biblio-etl),
+[archive-marc-etl](https://github.com/knaw-iisg/archive-marc-etl),
 [archive-etl](https://github.com/knaw-iisg/archive-etl),
-[findingaid-etl](https://github.com/knaw-iisg/findingaid-etl),
 [authorities-etl](https://github.com/knaw-iisg/authorities-etl) and
 [dataverse-etl](https://github.com/knaw-iisg/dataverse-etl). Builds an
 RDF graph (schema.org / `sdo` terms) describing colleagues, sourced from
@@ -15,7 +15,7 @@ fetches a short, hand-maintained list of colleagues directly from ORCID's
 public API. Every Person/Organization/CreativeWork node is minted at its own
 real, dereferenceable identifier from the start (`orcid.org`, `ror.org`,
 `doi.org`); there's no local "authority" layer for a later pipeline to fill
-in, the way biblio-etl/archive-etl/findingaid-etl's bare `person:`/
+in, the way biblio-etl/archive-marc-etl/archive-etl's bare `person:`/
 `organization:` IRIs need authorities-etl.
 
 ## Public instance
@@ -37,7 +37,7 @@ pip install -e .
 ## Usage
 
 Unlike the other five pipelines, **there is no `derived/` folder here, and
-that's deliberate, not an oversight.** biblio-etl/archive-etl/findingaid-etl/
+that's deliberate, not an oversight.** biblio-etl/archive-marc-etl/archive-etl/
 authorities-etl/dataverse-etl all describe already-published institutional
 catalog/archive data; a gitignored `derived/*.nt` sitting in the repo
 directory is a reasonable place for that. This pipeline's output is
@@ -135,7 +135,7 @@ pipelines use. As with all four of them, this dataset is **not** yet
 registered in the NDE Dataset Register -- that needs a license IRI, catalog
 IRI and access-rights statement nobody has supplied yet (see the
 `# TODO(IISG)` marker in `orcid_etl/nde_ap.py`, and the matching open issues
-on the other repos: biblio-etl#5, archive-etl#4, findingaid-etl#3,
+on the other repos: biblio-etl#5, archive-marc-etl#4, archive-etl#3,
 authorities-etl#1).
 
 ## Data quality
